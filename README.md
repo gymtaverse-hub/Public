@@ -2,9 +2,10 @@
 
 AI 특공대 · 소상공인 1분 마케팅 무료 진단 신청 랜딩페이지.
 
-- 공개 주소(활성화 후): https://gymtaverse-hub.github.io/free-diagnosis/
+- 공개 주소: https://gymtaverse-hub.github.io/Public/
+- 저장소: https://github.com/gymtaverse-hub/Public (공개)
 - 페이지: `index.html` (외부 CDN·외부 스크립트 없음, 모바일 우선, 다크모드 대응)
-- GitHub Pages 설정: `main` 브랜치 `/` (root), legacy build
+- GitHub Pages 설정: `gh-pages` 브랜치 `/` (root). `main`도 같은 내용으로 유지
 
 ## 페이지가 하는 일
 
