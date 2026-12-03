@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>AI 특공대 · 소상공인 1분 마케팅 무료 진단 신청</title>
+<meta name="description" content="매장명과 링크만 남기면 끝. SEO·GEO 노출, 상세페이지 전환율, 3초 훅 숏폼까지 AI 특공대가 1분 진단으로 짚어 드립니다. 무료 신청." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="AI 특공대 · 소상공인 1분 마케팅 무료 진단" />
+<meta property="og:description" content="SEO·GEO 노출, 상세페이지 전환율, 3초 훅 숏폼 — 세 가지만 봐도 우리 매장의 다음 한 수가 보입니다. 무료 진단 신청." />
+<meta name="theme-color" content="#0f766e" />
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --surface-2: #f0f2f5;
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --accent: #0f766e;
+    --accent-dark: #115e59;
+    --accent-soft: #ccfbf1;
+    --blue: #1d4ed8;
+    --blue-soft: #dbeafe;
+    --amber: #b45309;
+    --amber-soft: #fef3c7;
+    --radius: 18px;
+    --shadow: 0 2px 14px rgba(15, 23, 42, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0f14;
+      --surface: #141a23;
+      --surface-2: #1c2430;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --border: #263040;
+      --accent: #2dd4bf;
+      --accent-dark: #5eead4;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+      --blue: #60a5fa;
+      --blue-soft: rgba(96, 165, 250, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --shadow: 0 2px 16px rgba(0, 0, 0, 0.4);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    padding-bottom: env(safe-area-inset-bottom);
+    word-break: keep-all;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 18px; }
+  a { color: var(--accent-dark); }
+
+  /* hero */
+  .hero {
+    padding: calc(34px + env(safe-area-inset-top)) 0 26px;
+    background: linear-gradient(180deg, rgba(15, 118, 110, 0.10), rgba(15, 118, 110, 0) 78%);
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 700;
+    color: var(--accent-dark);
+    background: var(--accent-soft);
+    border: 1px solid rgba(15, 118, 110, 0.25);
+    padding: 5px 11px; border-radius: 999px;
+  }
+  .hero h1 {
+    margin: 14px 0 10px;
+    font-size: 27px; line-height: 1.32; letter-spacing: -0.03em;
+  }
+  .hero h1 em { font-style: normal; color: var(--accent-dark); }
+  .hero p.lead { margin: 0 0 18px; font-size: 15px; color: var(--muted); }
+  .hero-points { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 8px; }
+  .hero-points li {
+    display: flex; gap: 9px; align-items: flex-start;
+    font-size: 14px;
+  }
+  .hero-points li::before {
+    content: "✓"; flex: 0 0 auto;
+    width: 19px; height: 19px; margin-top: 1px;
+    border-radius: 999px; font-size: 12px; font-weight: 800;
+    display: inline-flex; align-items: center; justify-content: center;
+    color: #fff; background: var(--accent);
+  }
+  .cta-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .cta-main {
+    flex: 1 1 220px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    text-decoration: none; font-size: 16px; font-weight: 700;
+    padding: 15px 18px; border-radius: 14px;
+    color: #fff; background: var(--accent);
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.25);
+  }
+  .cta-main:active { transform: translateY(1px); }
+  .cta-sub {
+    flex: 1 1 160px;
+    display: inline-flex; align-items: center; justify-content: center;
+    text-decoration: none; font-size: 14px; font-weight: 600;
+    padding: 15px 16px; border-radius: 14px;
+    color: var(--text); background: var(--surface);
+    border: 1px solid var(--border);
+  }
+
+  section.block { padding: 26px 0; }
+  .sec-title { margin: 0 0 6px; font-size: 19px; letter-spacing: -0.02em; }
+  .sec-sub { margin: 0 0 16px; font-size: 13px; color: var(--muted); }
+
+  .cards { display: grid; gap: 12px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow);
+  }
+  .diag { display: flex; gap: 13px; align-items: flex-start; }
+  .diag .num {
+    flex: 0 0 auto; width: 30px; height: 30px; border-radius: 10px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800; font-family: "JetBrains Mono", ui-monospace, monospace;
+    background: var(--surface-2); color: var(--accent-dark);
+  }
+  .diag h3 { margin: 2px 0 4px; font-size: 15px; }
+  .diag p { margin: 0; font-size: 13px; color: var(--muted); }
+  .diag .tags { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+
+  form.card { padding: 18px 16px; }
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+  .field label .req { color: #dc2626; font-weight: 800; margin-left: 2px; }
+  .field .hint { font-weight: 500; color: var(--muted); font-size: 12px; }
+  input[type="text"], input[type="url"], input[type="email"], select, textarea {
+    width: 100%; font: inherit; font-size: 16px; /* iOS 확대 방지 */
+    color: var(--text); background: var(--surface-2);
+    border: 1px solid var(--border); border-radius: 12px;
+    padding: 13px 13px; outline: none; appearance: none;
+  }
+  input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.85; }
+  input:focus, select:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14); }
+  textarea { min-height: 84px; resize: vertical; }
+  .choices { display: grid; gap: 8px; }
+  .choice {
+    display: flex; gap: 9px; align-items: flex-start;
+    padding: 11px 12px; border: 1px solid var(--border); border-radius: 12px;
+    background: var(--surface-2); font-size: 13px; cursor: pointer;
+  }
+  .choice input { margin: 2px 0 0; width: 17px; height: 17px; accent-color: var(--accent); flex: 0 0 auto; }
+  .choice:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+  .submit {
+    width: 100%; font: inherit; font-size: 16px; font-weight: 800;
+    color: #fff; background: var(--accent); border: 0; border-radius: 14px;
+    padding: 16px; margin-top: 6px; cursor: pointer;
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.22);
+  }
+  .submit:disabled { opacity: 0.6; cursor: wait; }
+  .form-note { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
+
+  /* result */
+  .result { display: none; }
+  .result.show { display: block; }
+  .result .card { border-color: rgba(15, 118, 110, 0.4); }
+  .result h3 { margin: 0 0 4px; font-size: 17px; }
+  .result .lead { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+  #summaryBox {
+    width: 100%; min-height: 210px; font-size: 13px; line-height: 1.6;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--surface-2); border: 1px dashed var(--border); border-radius: 12px;
+    color: var(--text); padding: 12px; resize: vertical;
+  }
+  .send-list { display: grid; gap: 10px; margin-top: 14px; }
+  .send {
+    display: flex; gap: 12px; align-items: center;
+    text-decoration: none; color: var(--text);
+    border: 1px solid var(--border); border-radius: 14px;
+    padding: 13px 14px; background: var(--surface); cursor: pointer; width: 100%;
+    font: inherit; text-align: left;
+  }
+  .send .ico {
+    flex: 0 0 auto; width: 38px; height: 38px; border-radius: 12px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 18px; background: var(--surface-2);
+  }
+  .send .txt { flex: 1; min-width: 0; }
+  .send .txt b { display: block; font-size: 14px; }
+  .send .txt span { display: block; font-size: 12px; color: var(--muted); }
+  .send.primary { border-color: var(--accent); background: var(--accent-soft); }
+  .send .right { font-size: 12px; font-weight: 700; color: var(--accent-dark); flex: 0 0 auto; }
+  .after { margin-top: 14px; font-size: 12px; color: var(--muted); }
+  .again { background: none; border: 0; font: inherit; font-size: 13px; font-weight: 700; color: var(--accent-dark); padding: 6px 0; cursor: pointer; }
+
+  /* steps */
+  .steps { counter-reset: st; list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .steps li { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; }
+  .steps li::before {
+    counter-increment: st; content: counter(st);
+    flex: 0 0 auto; width: 24px; height: 24px; border-radius: 999px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 800; color: #fff; background: var(--accent);
+  }
+  .steps li b { font-weight: 700; }
+  .steps li span { color: var(--muted); }
+
+  .faq { display: grid; gap: 10px; }
+  details.card { padding: 14px 16px; }
+  details summary { cursor: pointer; font-size: 14px; font-weight: 700; list-style: none; }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after { content: "+"; float: right; color: var(--muted); font-weight: 700; }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+
+  footer {
+    padding: 30px 0 calc(36px + env(safe-area-inset-bottom));
+    font-size: 12px; color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+  footer p { margin: 0 0 6px; }
+  footer a { font-weight: 700; text-decoration: none; }
+
+  /* toast */
+  #toast {
+    position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 12px);
+    background: #111827; color: #fff;
+    font-size: 13px; font-weight: 600;
+    padding: 11px 16px; border-radius: 999px;
+    opacity: 0; pointer-events: none; transition: opacity 0.18s, transform 0.18s;
+    z-index: 50; max-width: calc(100% - 36px); text-align: center;
+  }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (min-width: 700px) {
+    .hero h1 { font-size: 34px; }
+    .cards { grid-template-columns: 1fr 1fr 1fr; }
+    .choices { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">🎯 AI 특공대 · 1분 마케팅 진단</span>
+    <h1>가게는 그대로인데<br />손님이 <em>검색에서</em> 안 보인다면</h1>
+    <p class="lead">매장명과 링크 하나만 남겨 주세요. SEO·GEO 노출, 상세페이지 전환율, 3초 훅 숏폼까지 — 지금 어디가 새는지 짚어 드립니다. <b>진단은 무료</b>입니다.</p>
+    <ul class="hero-points">
+      <li>네이버 플레이스·스마트스토어·인스타그램 주소만 있으면 됩니다</li>
+      <li>실제 페이지를 직접 열어 <b>실측한 근거</b>로만 진단합니다</li>
+      <li>결과는 인스타 DM 또는 메일로 받아보세요</li>
+    </ul>
+    <div class="cta-row">
+      <a class="cta-main" href="#apply">무료 진단 신청하기 →</a>
+      <a class="cta-sub" href="#what">무엇을 봐 주나요?</a>
+    </div>
+  </div>
+</div>
+
+<section class="block" id="what">
+  <div class="wrap">
+    <h2 class="sec-title">1분 진단, 이 세 가지를 봅니다</h2>
+    <p class="sec-sub">홈페이지·스마트스토어·플레이스에 실제로 들어가서 확인하는 항목입니다.</p>
+    <div class="cards">
+      <article class="card diag">
+        <div class="num">01</div>
+        <div>
+          <h3>SEO · GEO 노출 진단</h3>
+          <p>매장명·지역·메뉴·가격·운영시간이 검색엔진과 AI 검색(ChatGPT·퍼플렉시티)에 <b>글자로 읽히는지</b> 확인합니다. 이미지 한 장으로 된 상세페이지는 AI가 읽지 못합니다.</p>
+          <div class="tags"><span class="tag">지역 키워드</span><span class="tag">AI 검색 노출</span><span class="tag">구조화 정보</span></div>
+        </div>
+      </article>
+      <article class="card diag">
+        <div class="num">02</div>
+        <div>
+          <h3>상세페이지 전환율</h3>
+          <p>첫 화면 5초 안에 “뭐 하는 곳이고 왜 여기여야 하는지” 보이는지, 예약·문의 버튼이 한 번에 눌리는지, 후기·가격 안내 같은 <b>신뢰 신호</b>가 있는지 봅니다.</p>
+          <div class="tags"><span class="tag">첫 화면 카피</span><span class="tag">CTA 동선</span><span class="tag">가격 투명성</span></div>
+        </div>
+      </article>
+      <article class="card diag">
+        <div class="num">03</div>
+        <div>
+          <h3>3초 훅 숏폼 진단</h3>
+          <p>릴스·쇼츠 첫 3초에 <b>행동과 손실</b>이 걸려 있는지 봅니다. 정지 샷·로고 인트로로 시작하면 스크롤은 이미 지나갑니다. 우리 매장에 맞는 훅 한 줄을 제안합니다.</p>
+          <div class="tags"><span class="tag">첫 3초</span><span class="tag">저장·공유 유도</span><span class="tag">15초 구성</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="apply">
+  <div class="wrap">
+    <h2 class="sec-title">무료 진단 신청</h2>
+    <p class="sec-sub">아래 네 칸만 채우면 신청 내용이 자동으로 정리됩니다. 보내는 방법은 세 가지 중 편한 걸 고르세요.</p>
+
+    <form class="card" id="applyForm" novalidate>
+      <div class="field">
+        <label for="shop">매장명 <span class="req">*</span></label>
+        <input type="text" id="shop" name="shop" placeholder="예: 무결왁싱 수원점" autocomplete="organization" required />
+      </div>
+
+      <div class="field">
+        <label for="biz">업종 <span class="req">*</span></label>
+        <input type="text" id="biz" name="biz" list="bizList" placeholder="예: 왁싱·뷰티 / 카페 / 필라테스" autocomplete="off" required />
+        <datalist id="bizList">
+          <option value="뷰티·왁싱·네일"></option>
+          <option value="카페·베이커리"></option>
+          <option value="음식점·배달"></option>
+          <option value="필라테스·요가·헬스"></option>
+          <option value="운동용품·쇼핑몰"></option>
+          <option value="의류·액세서리"></option>
+          <option value="학원·교육"></option>
+          <option value="펫·반려동물"></option>
+        </datalist>
+      </div>
+
+      <div class="field">
+        <label for="link">네이버 플레이스 또는 인스타 URL <span class="req">*</span></label>
+        <input type="text" id="link" name="link" inputmode="url" placeholder="https://naver.me/... 또는 https://instagram.com/..." autocomplete="off" required />
+        <p class="form-note" style="margin-top:6px">홈페이지·스마트스토어 주소도 괜찮습니다.</p>
+      </div>
+
+      <div class="field">
+        <label for="contact">연락처 또는 이메일 <span class="req">*</span></label>
+        <input type="text" id="contact" name="contact" placeholder="010-0000-0000 또는 name@example.com" autocomplete="tel" required />
+      </div>
+
+      <div class="field">
+        <label>가장 궁금한 것 <span class="hint">(하나만 골라도 됩니다)</span></label>
+        <div class="choices" id="choices">
+          <label class="choice"><input type="checkbox" name="focus" value="SEO·GEO 검색 노출" /><span>검색·AI에서 우리 가게가 안 보임</span></label>
+          <label class="choice"><input type="checkbox" name="focus" value="상세페이지 전환율" /><span>페이지는 있는데 예약·문의가 없음</span></label>
+          <label class="choice"><input type="checkbox" name="focus" value="3초 훅 숏폼" /><span>릴스·쇼츠를 켜도 반응이 없음</span></label>
+          <label class="choice"><input type="checkbox" name="focus" value="셋 다" /><span>셋 다 궁금함</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="worry">한 줄 고민 <span class="hint">(선택)</span></label>
+        <textarea id="worry" name="worry" placeholder="예: 인스타는 하는데 DM 문의가 거의 없어요."></textarea>
+      </div>
+
+      <button class="submit" type="submit" id="submitBtn">무료 진단 신청 내용 만들기</button>
+      <p class="form-note">남겨 주신 정보는 진단과 회신 목적으로만 사용하고, 다른 곳에 쓰거나 넘기지 않습니다.</p>
+    </form>
+
+    <div class="result" id="result">
+      <div class="card">
+        <h3>신청 내용이 정리됐어요</h3>
+        <p class="lead">아래 내용을 그대로 보내 주시면 됩니다. 문구는 자유롭게 고쳐도 됩니다.</p>
+        <textarea id="summaryBox" spellcheck="false" aria-label="신청 요약 내용"></textarea>
+
+        <div class="send-list">
+          <a class="send primary" id="dmBtn" href="https://ig.me/m/gymtaverse" target="_blank" rel="noopener">
+            <span class="ico">💬</span>
+            <span class="txt"><b>인스타 @gymtaverse DM으로 보내기</b><span>누르면 내용이 복사되고 DM 창이 열립니다 → 붙여넣기만</span></span>
+            <span class="right">열기 ↗</span>
+          </a>
+          <a class="send" id="mailBtn" href="mailto:dongfitness@gmail.com">
+            <span class="ico">✉️</span>
+            <span class="txt"><b>이메일로 바로 보내기</b><span>dongfitness@gmail.com 앞으로 메일 앱이 열립니다</span></span>
+            <span class="right">열기 ↗</span>
+          </a>
+          <button class="send" type="button" id="copyBtn">
+            <span class="ico">📋</span>
+            <span class="txt"><b>신청 내용 복사</b><span>카톡·문자 등 어디든 붙여넣기</span></span>
+            <span class="right">복사</span>
+          </button>
+        </div>
+        <p class="after">DM은 <b>@gymtaverse</b> 프로필 → <b>메시지</b>로도 보낼 수 있어요. 보내신 뒤 답장이 오면 진단 결과를 함께 드립니다.</p>
+        <button class="again" type="button" id="againBtn">← 내용 수정하기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2 class="sec-title">진행 순서</h2>
+    <p class="sec-sub">신청부터 진단 결과까지 이렇게 진행됩니다.</p>
+    <ol class="steps">
+      <li><div><b>신청 내용 정리</b> <span>— 위 폼을 채우고 DM·메일로 보내기</span></div></li>
+      <li><div><b>링크 실측 확인</b> <span>— 플레이스·인스타·상세페이지를 직접 열어 근거를 모읍니다</span></div></li>
+      <li><div><b>1분 진단 요약표</b> <span>— 가장 급한 개선 포인트 Top 3 (현황 → 문제 → 수정 방향)</span></div></li>
+      <li><div><b>카피 Before / After 3안</b> <span>— 첫 화면 헤드라인·CTA·소개 문구</span></div></li>
+      <li><div><b>필요하면 15초 숏폼 콘티</b> <span>— 진단에서 나온 강점 1개 + 보완 훅 1개</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2 class="sec-title">자주 묻는 것</h2>
+    <div class="faq">
+      <details class="card">
+        <summary>정말 무료인가요?</summary>
+        <p>진단 자체는 무료입니다. 결과를 보고 영상·페이지 제작까지 맡기실지는 그때 따로 정하시면 됩니다. 진단만 받고 끝내셔도 괜찮습니다.</p>
+      </details>
+      <details class="card">
+        <summary>아직 홈페이지가 없어도 되나요?</summary>
+        <p>네. 네이버 플레이스나 인스타그램 계정만 있으면 그 화면을 기준으로 진단합니다. 오히려 “지금 있는 것”에서 바로 고칠 수 있는 걸 먼저 찾는 편이 빠릅니다.</p>
+      </details>
+      <details class="card">
+        <summary>어떤 정보를 보내야 하나요?</summary>
+        <p>매장명, 업종, 링크, 연락처 — 이 네 가지면 충분합니다. 링크는 공개된 주소만 보내 주세요(비밀번호가 필요한 페이지는 진단하지 않습니다).</p>
+      </details>
+      <details class="card">
+        <summary>결과는 어떻게 받나요?</summary>
+        <p>인스타 DM(<b>@gymtaverse</b>)이나 메일(dongfitness@gmail.com)로 받으실 수 있습니다. 신청하실 때 편한 쪽을 골라 보내 주세요.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>AI 특공대</b> · 소상공인의 1분을 아껴 드리는 마케팅 진단</p>
+    <p>인스타그램 <a href="https://www.instagram.com/gymtaverse/" target="_blank" rel="noopener">@gymtaverse</a> · 메일 <a href="mailto:dongfitness@gmail.com">dongfitness@gmail.com</a></p>
+    <p style="margin-top:12px; font-size:11px;">이 페이지에서 입력한 내용은 서버로 전송되지 않고, 신청자가 직접 고른 방법(DM·메일·복사)으로만 전달됩니다.</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  var form = document.getElementById("applyForm");
+  var result = document.getElementById("result");
+  var summaryBox = document.getElementById("summaryBox");
+  var dmBtn = document.getElementById("dmBtn");
+  var mailBtn = document.getElementById("mailBtn");
+  var copyBtn = document.getElementById("copyBtn");
+  var againBtn = document.getElementById("againBtn");
+  var toastEl = document.getElementById("toast");
+  var DRAFT_KEY = "free_diag_draft_v1";
+  var toastTimer = null;
+
+  function toast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 2200);
+  }
+
+  function todayKst() {
+    try {
+      var parts = new Intl.DateTimeFormat("ko-KR", {
+        timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit"
+      }).formatToParts(new Date());
+      var y = "", m = "", d = "";
+      parts.forEach(function (p) {
+        if (p.type === "year") y = p.value;
+        if (p.type === "month") m = p.value;
+        if (p.type === "day") d = p.value;
+      });
+      return y + "-" + m + "-" + d;
+    } catch (e) {
+      var t = new Date();
+      var mm = String(t.getMonth() + 1);
+      var dd = String(t.getDate());
+      if (mm.length < 2) mm = "0" + mm;
+      if (dd.length < 2) dd = "0" + dd;
+      return t.getFullYear() + "-" + mm + "-" + dd;
+    }
+  }
+
+  function val(id) {
+    var el = document.getElementById(id);
+    return el ? el.value.trim() : "";
+  }
+
+  function pickedFocus() {
+    var out = [];
+    document.querySelectorAll('input[name="focus"]:checked').forEach(function (cb) {
+      out.push(cb.value);
+    });
+    return out;
+  }
+
+  function buildSummary() {
+    var focus = pickedFocus();
+    var lines = [
+      "[AI 특공대 · 소상공인 1분 마케팅 무료 진단 신청]",
+      "",
+      "· 매장명: " + (val("shop") || "-"),
+      "· 업종: " + (val("biz") || "-"),
+      "· 링크: " + (val("link") || "-"),
+      "· 연락처: " + (val("contact") || "-"),
+      "· 궁금한 것: " + (focus.length ? focus.join(", ") : "전체 (SEO·GEO / 전환율 / 숏폼)"),
+      "· 한 줄 고민: " + (val("worry") || "-"),
+      "",
+      "· 신청일: " + todayKst(),
+      "",
+      "위 매장을 1분 진단으로 봐 주세요. 감사합니다."
+    ];
+    return lines.join("\n");
+  }
+
+  function saveDraft() {
+    try {
+      var data = {
+        shop: val("shop"), biz: val("biz"), link: val("link"),
+        contact: val("contact"), worry: val("worry"), focus: pickedFocus()
+      };
+      localStorage.setItem(DRAFT_KEY, JSON.stringify(data));
+    } catch (e) {}
+  }
+
+  function loadDraft() {
+    try {
+      var raw = localStorage.getItem(DRAFT_KEY);
+      if (!raw) return;
+      var d = JSON.parse(raw);
+      if (d.shop) document.getElementById("shop").value = d.shop;
+      if (d.biz) document.getElementById("biz").value = d.biz;
+      if (d.link) document.getElementById("link").value = d.link;
+      if (d.contact) document.getElementById("contact").value = d.contact;
+      if (d.worry) document.getElementById("worry").value = d.worry;
+      if (Array.isArray(d.focus)) {
+        document.querySelectorAll('input[name="focus"]').forEach(function (cb) {
+          cb.checked = d.focus.indexOf(cb.value) !== -1;
+        });
+      }
+    } catch (e) {}
+  }
+
+  function firstEmpty() {
+    if (!val("shop")) return "매장명";
+    if (!val("biz")) return "업종";
+    if (!val("link")) return "네이버 플레이스 또는 인스타 URL";
+    if (!val("contact")) return "연락처 또는 이메일";
+    return "";
+  }
+
+  function applyLinks(text) {
+    var subject = "[무료진단 신청] " + (val("shop") || "매장");
+    mailBtn.href = "mailto:dongfitness@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(text);
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var missing = firstEmpty();
+    if (missing) {
+      toast(missing + "을(를) 채워 주세요");
+      var el = document.getElementById(missing.indexOf("매장") === 0 ? "shop" : missing.indexOf("업종") === 0 ? "biz" : missing.indexOf("네이버") === 0 ? "link" : "contact");
+      if (el) { el.focus(); el.scrollIntoView({ behavior: "smooth", block: "center" }); }
+      return;
+    }
+    var text = buildSummary();
+    summaryBox.value = text;
+    applyLinks(text);
+    saveDraft();
+    result.classList.add("show");
+    result.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  // live update of the links when the summary is edited
+  summaryBox.addEventListener("input", function () { applyLinks(summaryBox.value); });
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () { return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  dmBtn.addEventListener("click", function () {
+    copyText(summaryBox.value || buildSummary()).then(function (ok) {
+      toast(ok ? "복사했어요. DM 창에 붙여넣기만 하세요!" : "DM 창에서 내용을 직접 복사해 주세요");
+    });
+    // the link itself opens ig.me/m/gymtaverse in a new tab
+  });
+
+  copyBtn.addEventListener("click", function () {
+    var text = summaryBox.value || buildSummary();
+    copyText(text).then(function (ok) {
+      toast(ok ? "신청 내용을 복사했어요" : "복사가 안 되면 내용을 길게 눌러 복사해 주세요");
+    });
+  });
+
+  againBtn.addEventListener("click", function () {
+    result.classList.remove("show");
+    document.getElementById("shop").scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  // save on typing so a closed tab does not lose the draft
+  ["shop", "biz", "link", "contact", "worry"].forEach(function (id) {
+    document.getElementById(id).addEventListener("change", saveDraft);
+  });
+  document.querySelectorAll('input[name="focus"]').forEach(function (cb) {
+    cb.addEventListener("change", saveDraft);
+  });
+
+  // live CTA links in case the visitor uses the form twice
+  applyLinks(buildSummary());
+  loadDraft();
+})();
+</script>
+</body>
+</html>
